@@ -872,8 +872,8 @@
         {
           "home": "Torino",
           "away": "Lazio",
-          "homeScore": null,
-          "awayScore": null
+          "homeScore": 1,
+          "awayScore": 2
         },
         {
           "home": "Udinese",
