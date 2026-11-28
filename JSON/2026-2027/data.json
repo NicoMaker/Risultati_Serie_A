@@ -842,8 +842,8 @@
         {
           "home": "Frosinone",
           "away": "Parma",
-          "homeScore": null,
-          "awayScore": null
+          "homeScore": 3,
+          "awayScore": 0
         },
         {
           "home": "Inter",
