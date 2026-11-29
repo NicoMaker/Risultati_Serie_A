@@ -836,8 +836,8 @@
         {
           "home": "Como",
           "away": "Juventus",
-          "homeScore": null,
-          "awayScore": null
+          "homeScore": 3,
+          "awayScore": 0
         },
         {
           "home": "Frosinone",
