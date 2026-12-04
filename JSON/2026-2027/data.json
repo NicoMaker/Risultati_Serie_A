@@ -830,8 +830,8 @@
         {
           "home": "Cagliari",
           "away": "Milan",
-          "homeScore": null,
-          "awayScore": null
+          "homeScore": 0,
+          "awayScore": 1
         },
         {
           "home": "Como",
@@ -854,8 +854,8 @@
         {
           "home": "Lecce",
           "away": "Atalanta",
-          "homeScore": null,
-          "awayScore": null
+          "homeScore": 1,
+          "awayScore": 2
         },
         {
           "home": "Roma",
