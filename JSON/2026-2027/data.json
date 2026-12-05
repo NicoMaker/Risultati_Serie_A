@@ -937,8 +937,8 @@
         {
           "home": "Monza",
           "away": "Como",
-          "homeScore": null,
-          "awayScore": null
+          "homeScore": 2,
+          "awayScore": 0
         },
         {
           "home": "Napoli",
