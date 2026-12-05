@@ -943,8 +943,8 @@
         {
           "home": "Napoli",
           "away": "Lecce",
-          "homeScore": null,
-          "awayScore": null
+          "homeScore": 0,
+          "awayScore": 1
         },
         {
           "home": "Venezia",
