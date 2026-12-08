@@ -901,8 +901,8 @@
         {
           "home": "Fiorentina",
           "away": "Cagliari",
-          "homeScore": null,
-          "awayScore": null
+          "homeScore": 3,
+          "awayScore": 1
         },
         {
           "home": "Frosinone",
@@ -949,8 +949,8 @@
         {
           "home": "Venezia",
           "away": "Sassuolo",
-          "homeScore": null,
-          "awayScore": null
+          "homeScore": 2,
+          "awayScore": 1
         }
       ]
     },
