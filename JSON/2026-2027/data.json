@@ -1049,8 +1049,8 @@
         {
           "home": "Lecce",
           "away": "Inter",
-          "homeScore": null,
-          "awayScore": null
+          "homeScore": 1,
+          "awayScore": 5
         },
         {
           "home": "Milan",
