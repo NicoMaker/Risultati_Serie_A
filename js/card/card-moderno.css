@@ -1,0 +1,81 @@
+/* card generiche: vetro, bordo luminoso, ingresso */
+.season-card,
+.day-card,
+.leaderboard-card,
+.leaderboard-filters-card,
+.legend-card,
+.controls-section,
+.table-wrapper,
+.legend-section .legend,
+.match-card {
+  background: var(--glass);
+  backdrop-filter: blur(16px) saturate(140%);
+  -webkit-backdrop-filter: blur(16px) saturate(140%);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+.season-card {
+  transition: 0.35s var(--ease);
+}
+.season-card:hover {
+  transform: translateY(-6px) scale(1.01);
+  box-shadow: var(--shadow), var(--glow);
+  border-color: var(--accent-green);
+}
+.season-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(
+    120deg,
+    transparent 40%,
+    rgba(25, 240, 160, 0.1) 50%,
+    transparent 60%
+  );
+  transform: translateX(-100%);
+  transition: transform 0.8s var(--ease);
+}
+.season-card:hover::before {
+  transform: translateX(100%);
+}
+.season-title,
+.day-header h2 {
+  font-family: var(--font-display);
+  font-weight: 700;
+  letter-spacing: 0.03em;
+}
+.season-tag,
+.day-tag {
+  background: var(--gradient-green);
+  color: var(--ink-on-accent);
+  font-weight: 800;
+  border-radius: 6px;
+  padding: 2px 9px;
+}
+.current-badge {
+  background: var(--gradient-green);
+  color: var(--ink-on-accent);
+  font-weight: 800;
+  border-radius: 999px;
+  animation: sa-pulse 2.2s ease-in-out infinite;
+}
+@keyframes sa-pulse {
+  0%,
+  100% {
+    box-shadow: 0 0 0 0 rgba(25, 240, 160, 0.5);
+  }
+  50% {
+    box-shadow: 0 0 0 9px rgba(25, 240, 160, 0);
+  }
+}
+.champion-badge {
+  border-radius: 999px;
+}
+.crest-wrap--champion {
+  box-shadow:
+    0 0 0 4px rgba(255, 204, 51, 0.18),
+    0 0 32px rgba(255, 204, 51, 0.35);
+}
+

@@ -1,0 +1,21 @@
+/* Anno stagione sulle card home */
+.season-year {
+  display: block;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.7rem;
+  letter-spacing: 0.04em;
+  line-height: 1.1;
+  margin: 2px 0 6px;
+  font-variant-numeric: tabular-nums;
+  background: var(--gradient-green);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.ticket-stub {
+  width: 64px;
+}
+.ticket-stub-year {
+  font-size: 1.05rem;
+}

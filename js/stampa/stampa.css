@@ -1,0 +1,13 @@
+@media print {
+  .bg-animation,
+  .sa-progress,
+  .sa-top,
+  .whatsapp-btn,
+  .icon-button {
+    display: none !important;
+  }
+  body {
+    background: #fff;
+  }
+}
+

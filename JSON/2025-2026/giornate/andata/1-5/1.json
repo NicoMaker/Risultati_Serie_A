@@ -1,0 +1,65 @@
+{
+  "giornata": 1,
+  "partite": [
+    {
+      "home": "Genoa",
+      "away": "Lecce",
+      "homeScore": 0,
+      "awayScore": 0
+    },
+    {
+      "home": "Sassuolo",
+      "away": "Napoli",
+      "homeScore": 0,
+      "awayScore": 2
+    },
+    {
+      "home": "Milan",
+      "away": "Cremonese",
+      "homeScore": 1,
+      "awayScore": 2
+    },
+    {
+      "home": "Roma",
+      "away": "Bologna",
+      "homeScore": 1,
+      "awayScore": 0
+    },
+    {
+      "home": "Cagliari",
+      "away": "Fiorentina",
+      "homeScore": 1,
+      "awayScore": 1
+    },
+    {
+      "home": "Como",
+      "away": "Lazio",
+      "homeScore": 2,
+      "awayScore": 0
+    },
+    {
+      "home": "Atalanta",
+      "away": "Pisa",
+      "homeScore": 1,
+      "awayScore": 1
+    },
+    {
+      "home": "Juventus",
+      "away": "Parma",
+      "homeScore": 2,
+      "awayScore": 0
+    },
+    {
+      "home": "Udinese",
+      "away": "Verona",
+      "homeScore": 1,
+      "awayScore": 1
+    },
+    {
+      "home": "Inter",
+      "away": "Torino",
+      "homeScore": 5,
+      "awayScore": 0
+    }
+  ]
+}

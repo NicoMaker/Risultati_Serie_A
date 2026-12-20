@@ -1,0 +1,92 @@
+/* classifiche */
+.standings-table,
+.leaderboard-table {
+  border-collapse: separate;
+  border-spacing: 0 4px;
+  font-variant-numeric: tabular-nums;
+}
+.standings-table thead th,
+.leaderboard-table thead th {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  background: var(--bg-card);
+  color: var(--text-secondary);
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.09em;
+}
+.standings-table tbody tr,
+.leaderboard-table tbody tr {
+  transition:
+    transform 0.2s var(--ease),
+    background 0.2s;
+  animation: sa-row 0.5s var(--ease) both;
+}
+.standings-table tbody tr:hover,
+.leaderboard-table tbody tr:hover {
+  transform: scale(1.008);
+  background: var(--bg-card-alt);
+}
+@keyframes sa-row {
+  from {
+    opacity: 0;
+    transform: translateX(-14px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+.standings-table tbody tr:nth-child(n) {
+  animation-delay: calc(var(--i, 0) * 18ms);
+}
+.pts-col,
+.leaderboard-table td:nth-child(3) {
+  font-family: var(--font-display);
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--accent-green);
+}
+.pos-col,
+.position {
+  font-family: var(--font-display);
+  font-weight: 700;
+}
+tr[data-zone="championship"] .pos-col {
+  color: #ffcc33;
+  text-shadow: 0 0 14px rgba(255, 204, 51, 0.6);
+}
+tr[data-zone] td:first-child {
+  box-shadow: inset 4px 0 0 var(--zone, transparent);
+}
+tr[data-zone="championship"] {
+  --zone: #ffcc33;
+}
+tr[data-zone="champions"] {
+  --zone: #3b82f6;
+}
+tr[data-zone="europa"] {
+  --zone: #fb923c;
+}
+tr[data-zone="conference"] {
+  --zone: #84cc16;
+}
+tr[data-zone="relegation"] {
+  --zone: #ef4444;
+}
+.scudetto-row .position {
+  box-shadow: 0 0 18px rgba(255, 204, 51, 0.55);
+}
+.spinner {
+  border-top-color: var(--accent-green);
+}
+.whatsapp-btn {
+  border-radius: 14px;
+  transition: 0.25s var(--ease);
+}
+.whatsapp-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 30px -8px rgba(37, 211, 102, 0.55);
+}
+

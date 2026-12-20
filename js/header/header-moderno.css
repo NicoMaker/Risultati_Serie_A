@@ -1,0 +1,50 @@
+/* header a vetro */
+header,
+.app-header {
+  padding-top: 36px;
+}
+.header-content h1,
+.title-container h1 {
+  background: linear-gradient(
+    100deg,
+    var(--text-primary) 30%,
+    var(--accent-green) 100%
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-family: var(--font-display);
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+}
+.brand-logo,
+.serie-logo {
+  border-radius: 10px;
+  box-shadow: var(--glow);
+}
+.tricolore-bar {
+  height: 6px;
+  background: var(--gradient-green);
+}
+.icon-button,
+.back-button {
+  background: var(--glass);
+  backdrop-filter: blur(12px);
+  border-radius: 12px;
+  transition: 0.25s var(--ease);
+}
+.icon-button:hover,
+.back-button:hover {
+  box-shadow: var(--glow);
+  border-color: var(--accent-green);
+}
+.season-badge {
+  background: var(--gradient-green);
+  color: var(--ink-on-accent);
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  padding: 4px 14px;
+  clip-path: polygon(6% 0, 100% 0, 94% 100%, 0 100%);
+}
+

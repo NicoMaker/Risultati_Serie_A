@@ -1,0 +1,41 @@
+/* ===== Zone classifica (Champions, Europa, Conference, retrocessione) =====
+   Colore vivo preso da config.json (--zone), tinta sulle celle + barra a sinistra */
+.leaderboard-table tbody tr[data-zone] td {
+  background: color-mix(in srgb, var(--zone) 15%, transparent);
+  transition: background 0.2s;
+}
+.leaderboard-table tbody tr[data-zone]:hover td {
+  background: color-mix(in srgb, var(--zone) 28%, transparent);
+}
+.leaderboard-table tbody tr[data-zone] td:first-child {
+  box-shadow: inset 5px 0 0 var(--zone);
+  border-radius: 10px 0 0 10px;
+}
+.leaderboard-table tbody tr[data-zone] td:last-child {
+  border-radius: 0 10px 10px 0;
+}
+.leaderboard-table tbody tr[data-zone] .position {
+  background: var(--zone);
+  border-color: var(--zone);
+  color: #fff;
+  box-shadow: 0 0 14px -2px var(--zone);
+}
+.leaderboard-table tbody tr.scudetto-row .position {
+  color: #1a1300;
+  box-shadow: 0 0 18px rgba(255, 204, 51, 0.7);
+}
+.scudetto-row {
+  background: none !important;
+  border: 0 !important;
+}
+.legend-color {
+  width: 16px;
+  height: 16px;
+  border-radius: 5px;
+  box-shadow: 0 0 10px -2px currentColor;
+}
+.legend-item {
+  padding: 6px 0;
+  line-height: 1.35;
+}
+

@@ -23,45 +23,45 @@
       href="https://www.calciomagazine.net/wp-content/uploads/2024/07/serie-a-enilive-logo.jpg"
       type="image/jpeg"
     />
-    <link rel="stylesheet" href="../../styles/base/foundation.css" />
-    <link rel="stylesheet" href="../../styles/components/header.css" />
-    <link rel="stylesheet" href="../../styles/components/whatsapp-button.css" />
-    <link rel="stylesheet" href="../../styles/components/footer.css" />
-    <link rel="stylesheet" href="../../styles/components/view-switcher.css" />
+    <link rel="stylesheet" href="../../js/base/foundation.css" />
+    <link rel="stylesheet" href="../../js/header/header.css" />
+    <link rel="stylesheet" href="../../js/whatsapp/pulsante-whatsapp.css" />
+    <link rel="stylesheet" href="../../js/footer/footer.css" />
+    <link rel="stylesheet" href="../../js/vista/selettore-vista.css" />
     <link
       rel="stylesheet"
-      href="../../styles/components/skeleton-loading.css"
+      href="../../js/skeleton/skeleton.css"
     />
     <link
       rel="stylesheet"
-      href="../../styles/components/giornate-calendario.css"
+      href="../../js/calendario/calendario.css"
     />
-    <link rel="stylesheet" href="../../styles/components/match-card.css" />
+    <link rel="stylesheet" href="../../js/calendario/partita-card.css" />
     <link
       rel="stylesheet"
-      href="../../styles/components/italy-flag-badge.css"
-    />
-    <link
-      rel="stylesheet"
-      href="../../styles/components/classifica-tabella.css"
+      href="../../js/badge-italia/badge-italia.css"
     />
     <link
       rel="stylesheet"
-      href="../../styles/components/classifica-filtri.css"
+      href="../../js/classifica/tabella/tabella.css"
     />
     <link
       rel="stylesheet"
-      href="../../styles/components/classifica-slider-giornate.css"
+      href="../../js/classifica/filtri/filtri.css"
     />
     <link
       rel="stylesheet"
-      href="../../styles/components/classifica-ordinamento.css"
+      href="../../js/classifica/filtri/slider-giornate.css"
     />
-    <link rel="stylesheet" href="../../styles/components/floating-button.css" />
-    <link rel="stylesheet" href="../../styles/responsive/home-responsive.css" />
     <link
       rel="stylesheet"
-      href="../../styles/responsive/risultati-responsive.css"
+      href="../../js/classifica/ricerca-ordinamento/ordinamento.css"
+    />
+    <link rel="stylesheet" href="../../js/torna-home/torna-home.css" />
+    <link rel="stylesheet" href="../../js/responsive/home-responsive.css" />
+    <link
+      rel="stylesheet"
+      href="../../js/responsive/risultati-responsive.css"
     />
     <meta name="theme-color" content="#050912" />
     <meta
@@ -74,12 +74,24 @@
       content="Archivio completo di calendari, risultati e classifiche della Serie A, stagione per stagione."
     />
     <link rel="manifest" href="../../manifest.webmanifest" />
-    <link rel="stylesheet" href="../../styles/modern.css" />
+    <link rel="stylesheet" href="../../js/base/tema-colori.css" />
+    <link rel="stylesheet" href="../../js/scroll/barra-progresso.css" />
+    <link rel="stylesheet" href="../../js/header/header-moderno.css" />
+    <link rel="stylesheet" href="../../js/card/card-moderno.css" />
+    <link rel="stylesheet" href="../../js/calendario/calendario-moderno.css" />
+    <link rel="stylesheet" href="../../js/classifica/ricerca-ordinamento/ricerca-moderno.css" />
+    <link rel="stylesheet" href="../../js/classifica/tabella/tabella-moderno.css" />
+    <link rel="stylesheet" href="../../js/footer/footer-moderno.css" />
+    <link rel="stylesheet" href="../../js/scroll/comparsa-card.css" />
+    <link rel="stylesheet" href="../../js/responsive/responsive-moderno.css" />
+    <link rel="stylesheet" href="../../js/stampa/stampa.css" />
+    <link rel="stylesheet" href="../../js/classifica/tabella/zone.css" />
+    <link rel="stylesheet" href="../../js/stagioni-home/anno-stagione.css" />
   </head>
   <body>
     <div class="bg-animation"></div>
 
-    <div id="resultsdata" link="../../JSON/2026-2027/data.json"></div>
+    <div id="resultsdata" link="../../JSON/2026-2027/giornate/index.json"></div>
     <div id="configdata" link="../../JSON/2026-2027/config.json"></div>
 
     <div class="container">
@@ -305,14 +317,20 @@
       </div>
     </div>
 
-    <script src="../../JS/risultati/core/core.js"></script>
-    <script src="../../JS/risultati/skeletons/skeletons.js"></script>
-    <script src="../../JS/risultati/calendario/calendario.js"></script>
-    <script src="../../JS/risultati/classifica/core.js"></script>
-    <script src="../../JS/risultati/classifica/filtri.js"></script>
-    <script src="../../JS/risultati/classifica/ricerca-ordinamento.js"></script>
-    <script src="../../JS/risultati/whatsapp/whatsapp.js"></script>
-    <script src="../../JS/risultati/bootstrap/bootstrap.js"></script>
-    <script src="../../JS/modern.js"></script>
+    <script src="../../js/app-stagione/app-stagione.js"></script>
+    <script src="../../js/tema/tema-stagione.js"></script>
+    <script src="../../js/header/dateline-stagione.js"></script>
+    <script src="../../js/vista/selettore-vista.js"></script>
+    <script src="../../js/dati-stagione/caricamento-dati.js"></script>
+    <script src="../../js/skeleton/skeleton.js"></script>
+    <script src="../../js/calendario/calendario.js"></script>
+    <script src="../../js/classifica/tabella/calcolo-classifica.js"></script>
+    <script src="../../js/classifica/filtri/filtri.js"></script>
+    <script src="../../js/classifica/ricerca-ordinamento/ricerca-ordinamento.js"></script>
+    <script src="../../js/whatsapp/whatsapp-stagione.js"></script>
+    <script src="../../js/torna-home/torna-home.js"></script>
+    <script src="../../js/app-stagione/avvio.js"></script>
+    <script src="../../js/scroll/barra-progresso.js"></script>
+    <script src="../../js/scroll/comparsa-card.js"></script>
   </body>
 </html>

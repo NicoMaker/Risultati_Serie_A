@@ -1,0 +1,9 @@
+@media (max-width: 640px) {
+  .container,
+  .app-container {
+    padding: 0 12px;
+  }
+  .score {
+    font-size: 1.5rem;
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "giornata": 35,
+  "partite": [
+    {
+      "home": "Atalanta",
+      "away": "Genoa",
+      "homeScore": 0,
+      "awayScore": 0
+    },
+    {
+      "home": "Bologna",
+      "away": "Cagliari",
+      "homeScore": 0,
+      "awayScore": 0
+    },
+    {
+      "home": "Como",
+      "away": "Napoli",
+      "homeScore": 0,
+      "awayScore": 0
+    },
+    {
+      "home": "Cremonese",
+      "away": "Lazio",
+      "homeScore": 1,
+      "awayScore": 2
+    },
+    {
+      "home": "Inter",
+      "away": "Parma",
+      "homeScore": 2,
+      "awayScore": 0
+    },
+    {
+      "home": "Juventus",
+      "away": "Verona",
+      "homeScore": 1,
+      "awayScore": 1
+    },
+    {
+      "home": "Pisa",
+      "away": "Lecce",
+      "homeScore": 1,
+      "awayScore": 2
+    },
+    {
+      "home": "Roma",
+      "away": "Fiorentina",
+      "homeScore": 4,
+      "awayScore": 0
+    },
+    {
+      "home": "Sassuolo",
+      "away": "Milan",
+      "homeScore": 2,
+      "awayScore": 0
+    },
+    {
+      "home": "Udinese",
+      "away": "Torino",
+      "homeScore": 2,
+      "awayScore": 0
+    }
+  ]
+}

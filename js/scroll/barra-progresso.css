@@ -1,0 +1,42 @@
+/* progress di scroll + torna su */
+.sa-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 3px;
+  width: 100%;
+  z-index: 100;
+  transform-origin: 0 50%;
+  transform: scaleX(0);
+  background: var(--gradient-green);
+  box-shadow: 0 0 12px var(--accent-green);
+}
+.sa-top {
+  position: fixed;
+  right: 18px;
+  bottom: 18px;
+  z-index: 90;
+  width: 46px;
+  height: 46px;
+  border-radius: 14px;
+  border: 1px solid var(--border);
+  background: var(--glass);
+  backdrop-filter: blur(14px);
+  color: var(--text-primary);
+  font-size: 1.1rem;
+  cursor: pointer;
+  opacity: 0;
+  transform: translateY(12px);
+  pointer-events: none;
+  transition: 0.3s var(--ease);
+}
+.sa-top.show {
+  opacity: 1;
+  transform: none;
+  pointer-events: auto;
+}
+.sa-top:hover {
+  border-color: var(--accent-green);
+  box-shadow: var(--glow);
+}
+

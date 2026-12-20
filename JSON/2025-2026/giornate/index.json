@@ -1,0 +1,246 @@
+{
+  "season": "2025-2026",
+  "config": "../config.json",
+  "squadre": "../squadre.json",
+  "totaleGiornate": 38,
+  "giornate": [
+    {
+      "giornata": 1,
+      "girone": "andata",
+      "file": "andata/1-5/1.json",
+      "partite": 10
+    },
+    {
+      "giornata": 2,
+      "girone": "andata",
+      "file": "andata/1-5/2.json",
+      "partite": 10
+    },
+    {
+      "giornata": 3,
+      "girone": "andata",
+      "file": "andata/1-5/3.json",
+      "partite": 10
+    },
+    {
+      "giornata": 4,
+      "girone": "andata",
+      "file": "andata/1-5/4.json",
+      "partite": 10
+    },
+    {
+      "giornata": 5,
+      "girone": "andata",
+      "file": "andata/1-5/5.json",
+      "partite": 10
+    },
+    {
+      "giornata": 6,
+      "girone": "andata",
+      "file": "andata/6-10/6.json",
+      "partite": 10
+    },
+    {
+      "giornata": 7,
+      "girone": "andata",
+      "file": "andata/6-10/7.json",
+      "partite": 10
+    },
+    {
+      "giornata": 8,
+      "girone": "andata",
+      "file": "andata/6-10/8.json",
+      "partite": 10
+    },
+    {
+      "giornata": 9,
+      "girone": "andata",
+      "file": "andata/6-10/9.json",
+      "partite": 10
+    },
+    {
+      "giornata": 10,
+      "girone": "andata",
+      "file": "andata/6-10/10.json",
+      "partite": 10
+    },
+    {
+      "giornata": 11,
+      "girone": "andata",
+      "file": "andata/11-15/11.json",
+      "partite": 10
+    },
+    {
+      "giornata": 12,
+      "girone": "andata",
+      "file": "andata/11-15/12.json",
+      "partite": 10
+    },
+    {
+      "giornata": 13,
+      "girone": "andata",
+      "file": "andata/11-15/13.json",
+      "partite": 10
+    },
+    {
+      "giornata": 14,
+      "girone": "andata",
+      "file": "andata/11-15/14.json",
+      "partite": 10
+    },
+    {
+      "giornata": 15,
+      "girone": "andata",
+      "file": "andata/11-15/15.json",
+      "partite": 10
+    },
+    {
+      "giornata": 16,
+      "girone": "andata",
+      "file": "andata/16-19/16.json",
+      "partite": 10
+    },
+    {
+      "giornata": 17,
+      "girone": "andata",
+      "file": "andata/16-19/17.json",
+      "partite": 10
+    },
+    {
+      "giornata": 18,
+      "girone": "andata",
+      "file": "andata/16-19/18.json",
+      "partite": 10
+    },
+    {
+      "giornata": 19,
+      "girone": "andata",
+      "file": "andata/16-19/19.json",
+      "partite": 10
+    },
+    {
+      "giornata": 20,
+      "girone": "ritorno",
+      "file": "ritorno/20-24/20.json",
+      "partite": 10
+    },
+    {
+      "giornata": 21,
+      "girone": "ritorno",
+      "file": "ritorno/20-24/21.json",
+      "partite": 10
+    },
+    {
+      "giornata": 22,
+      "girone": "ritorno",
+      "file": "ritorno/20-24/22.json",
+      "partite": 10
+    },
+    {
+      "giornata": 23,
+      "girone": "ritorno",
+      "file": "ritorno/20-24/23.json",
+      "partite": 10
+    },
+    {
+      "giornata": 24,
+      "girone": "ritorno",
+      "file": "ritorno/20-24/24.json",
+      "partite": 10
+    },
+    {
+      "giornata": 25,
+      "girone": "ritorno",
+      "file": "ritorno/25-29/25.json",
+      "partite": 10
+    },
+    {
+      "giornata": 26,
+      "girone": "ritorno",
+      "file": "ritorno/25-29/26.json",
+      "partite": 10
+    },
+    {
+      "giornata": 27,
+      "girone": "ritorno",
+      "file": "ritorno/25-29/27.json",
+      "partite": 10
+    },
+    {
+      "giornata": 28,
+      "girone": "ritorno",
+      "file": "ritorno/25-29/28.json",
+      "partite": 10
+    },
+    {
+      "giornata": 29,
+      "girone": "ritorno",
+      "file": "ritorno/25-29/29.json",
+      "partite": 10
+    },
+    {
+      "giornata": 30,
+      "girone": "ritorno",
+      "file": "ritorno/30-34/30.json",
+      "partite": 10
+    },
+    {
+      "giornata": 31,
+      "girone": "ritorno",
+      "file": "ritorno/30-34/31.json",
+      "partite": 10
+    },
+    {
+      "giornata": 32,
+      "girone": "ritorno",
+      "file": "ritorno/30-34/32.json",
+      "partite": 10
+    },
+    {
+      "giornata": 33,
+      "girone": "ritorno",
+      "file": "ritorno/30-34/33.json",
+      "partite": 10
+    },
+    {
+      "giornata": 34,
+      "girone": "ritorno",
+      "file": "ritorno/30-34/34.json",
+      "partite": 10
+    },
+    {
+      "giornata": 35,
+      "girone": "ritorno",
+      "file": "ritorno/35-38/35.json",
+      "partite": 10
+    },
+    {
+      "giornata": 36,
+      "girone": "ritorno",
+      "file": "ritorno/35-38/36.json",
+      "partite": 10
+    },
+    {
+      "giornata": 37,
+      "girone": "ritorno",
+      "file": "ritorno/35-38/37.json",
+      "partite": 10
+    },
+    {
+      "giornata": 38,
+      "girone": "ritorno",
+      "file": "ritorno/35-38/38.json",
+      "partite": 10
+    }
+  ],
+  "gironi": {
+    "andata": {
+      "da": 1,
+      "a": 19
+    },
+    "ritorno": {
+      "da": 20,
+      "a": 38
+    }
+  }
+}
