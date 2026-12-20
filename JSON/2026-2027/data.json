@@ -1073,14 +1073,14 @@
         {
           "home": "Torino",
           "away": "Cagliari",
-          "homeScore": null,
-          "awayScore": null
+          "homeScore": 1,
+          "awayScore": 0
         },
         {
           "home": "Venezia",
           "away": "Monza",
-          "homeScore": null,
-          "awayScore": null
+          "homeScore": 1,
+          "awayScore": 2
         }
       ]
     },
