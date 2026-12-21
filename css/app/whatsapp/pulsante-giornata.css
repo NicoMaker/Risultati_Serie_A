@@ -1,0 +1,41 @@
+/* ===================== WHATSAPP: BOTTONE DELLA GIORNATA ===================== */
+
+.whatsapp-day-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: linear-gradient(135deg, #25d366 0%, #1a9c4d 100%);
+  color: #fff;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 7px;
+  font-size: 0.82rem;
+  font-weight: 700;
+  font-family: var(--font-body);
+  cursor: pointer;
+  transition:
+    transform 0.2s ease,
+    filter 0.2s ease;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.22);
+}
+
+.whatsapp-day-btn:hover {
+  filter: brightness(1.06);
+  transform: translateY(-1px);
+}
+
+.day-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+@media (max-width: 768px) {
+  .whatsapp-day-btn {
+    font-size: 0.78rem;
+    padding: 6px 12px;
+  }
+  .whatsapp-day-btn span {
+    display: none;
+  }
+}
